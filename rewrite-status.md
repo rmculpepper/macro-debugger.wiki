@@ -37,6 +37,7 @@
   - rename-transformers
   - remove mzscheme module tests?
   - test on collections!
+  - syntax-local-*
   + add to test helpers: macros with protection
 - UI: macro steps with armed init stx don't get redex highlighting!
   - problem: rearm-frame in vctx gets applied to term but not foci
