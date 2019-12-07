@@ -19,6 +19,7 @@
 + mark synthetic syntax nodes with property, display in stepper details window?
 + use vt to apply renames in hidden mode; use stx->datum, S-expression approx to prune search
 + fix vt-seek performance
++ UI: w/ hiding, shows final result as tainted!, eg `(pid1 'a)`
 
 # To do (maybe)
 
@@ -37,9 +38,6 @@
   - remove mzscheme module tests?
   - test on collections!
   + add to test helpers: macros with protection
-- UI: w/ hiding, shows final result as tainted!
-  - eg `(pid1 'a)`
-  - eg `(pidn (Tid (pidn (Tid 'a))))` -- w/ show Tid
 - UI: macro steps with armed init stx don't get redex highlighting!
   - problem: rearm-frame in vctx gets applied to term but not foci
 - UI: lock/bang gets color, clickback of surrounding term, not term it describes
