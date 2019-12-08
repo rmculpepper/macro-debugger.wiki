@@ -46,6 +46,8 @@
   - add milestones? (module passes, ...)
 - v is non-authoritative (wrt syntax); describe in detail what v contains, invariants, etc
 - check every #:walk; should be independent of any any rename/track parts
+- performance
+  - add hack to skip all phase > 0 sub-derivs?
 
 # To do (long-term, maybe)
 
