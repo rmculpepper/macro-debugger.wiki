@@ -23,9 +23,6 @@
 
 # To do (maybe)
 
-- fine-grained block/letrec steps?
-- move to free-form Actions system
-- remove ListDeriv entirely -- eh, don't want to touch begin-for-syntax code
 - analyze core form final simplifications eg, stratified body, letrec-values, etc
 - clean up step types and descriptions
   - clean up tests: specify in tests what steps are interesting
@@ -47,9 +44,16 @@
 - maybe change T != (T . T), but sync converts (T . T) -> T?
 - reduction language
   - add milestones? (module passes, ...)
-- use honesty masks for frontier too? (separate param, F=frontier, T=cleared)
 - v is non-authoritative (wrt syntax); describe in detail what v contains, invariants, etc
 - check every #:walk; should be independent of any any rename/track parts
+
+# To do (long-term, maybe)
+
+- fine-grained block/letrec steps?
+- move to free-form Actions system
+- remove ListDeriv entirely -- eh, don't want to touch begin-for-syntax code
+- use honesty masks for frontier too? (separate param, F=frontier, T=cleared)
+
 
 # Other thoughts
 
