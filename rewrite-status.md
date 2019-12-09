@@ -20,6 +20,8 @@
 + use vt to apply renames in hidden mode; use stx->datum, S-expression approx to prune search
 + fix vt-seek performance
 + UI: w/ hiding, shows final result as tainted!, eg `(pid1 'a)`
++ test on collections!
+  - no errors, most mismatches eliminated except in racket/private/for, racket/snip/private/style
 
 # To do (maybe)
 
@@ -33,7 +35,6 @@
   - modules: lifts (new kinds), submodules, tagging, ...
   - rename-transformers
   - remove mzscheme module tests?
-  - test on collections!
   - syntax-local-*
   + add to test helpers: macros with protection
 - UI: macro steps with armed init stx don't get redex highlighting!
