@@ -41,6 +41,7 @@
 - UI: macro steps with armed init stx don't get redex highlighting!
   - problem: rearm-frame in vctx gets applied to term but not foci
 - UI: show list of all steps, mark hidden (and why)...
+- UI: make state available to syntax property display, indicate is-binder, is-reference, etc
 - UI: options menu -> preferences frame?
 - maybe change T != (T . T), but sync converts (T . T) -> T?
 - reduction language
