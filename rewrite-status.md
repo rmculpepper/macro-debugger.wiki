@@ -21,7 +21,7 @@
 + fix vt-seek performance
 + UI: w/ hiding, shows final result as tainted!, eg `(pid1 'a)`
 + test on collections!
-  - no errors, most mismatches eliminated except in racket/private/for, racket/snip/private/style
+  - errors on scribble/html-render, xml/private/writer
 
 # To do (maybe)
 
