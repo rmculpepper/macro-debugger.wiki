@@ -22,6 +22,7 @@
 + UI: w/ hiding, shows final result as tainted!, eg `(pid1 'a)`
 + test on collections!
   - errors on scribble/html-render, xml/private/writer
++ fixed UI: lock/bang gets color, clickback of surrounding term, not term it describes
 
 # To do (maybe)
 
@@ -39,7 +40,6 @@
   + add to test helpers: macros with protection
 - UI: macro steps with armed init stx don't get redex highlighting!
   - problem: rearm-frame in vctx gets applied to term but not foci
-- UI: lock/bang gets color, clickback of surrounding term, not term it describes
 - UI: show list of all steps, mark hidden (and why)...
 - UI: options menu -> preferences frame?
 - maybe change T != (T . T), but sync converts (T . T) -> T?
