@@ -22,14 +22,14 @@
 + UI: w/ hiding, shows final result as tainted!, eg `(pid1 'a)`
 + test on collections!
 + fixed UI: lock/bang gets color, clickback of surrounding term, not term it describes
++ clean up step types and descriptions
+  + clean up tests: specify in tests what steps are interesting (well, better, anyway)
++ do-renames, VT, etc: sort out when Stx vs Syntax, equal vs eq
 
 # To do (maybe)
 
 - analyze core form final simplifications eg, stratified body, letrec-values, etc
-- clean up step types and descriptions
-  - clean up tests: specify in tests what steps are interesting
-- do-renames, VT, etc: sort out when Stx vs Syntax, equal vs eq
-  - maybe mark, unmark, and sync should be special?
+- maybe mark, unmark, and sync should be special?
 - add tests
   - expand vs ecte
   - modules: lifts (new kinds), submodules, tagging, ...
