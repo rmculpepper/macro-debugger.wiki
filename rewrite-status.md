@@ -21,7 +21,6 @@
 + fix vt-seek performance
 + UI: w/ hiding, shows final result as tainted!, eg `(pid1 'a)`
 + test on collections!
-  - errors on scribble/html-render, xml/private/writer
 + fixed UI: lock/bang gets color, clickback of surrounding term, not term it describes
 
 # To do (maybe)
@@ -44,8 +43,6 @@
 - UI: make state available to syntax property display, indicate is-binder, is-reference, etc
 - UI: options menu -> preferences frame?
 - maybe change T != (T . T), but sync converts (T . T) -> T?
-- reduction language
-  - add milestones? (module passes, ...)
 - v is non-authoritative (wrt syntax); describe in detail what v contains, invariants, etc
 - check every #:walk; should be independent of any any rename/track parts
 - performance
@@ -53,7 +50,6 @@
 
 # To do (long-term, maybe)
 
-- fine-grained block/letrec steps?
 - move to free-form Actions system
 - remove ListDeriv entirely -- eh, don't want to touch begin-for-syntax code
 - use honesty masks for frontier too? (separate param, F=frontier, T=cleared)
