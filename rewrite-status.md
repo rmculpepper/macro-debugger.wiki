@@ -42,6 +42,7 @@
 - UI: show list of all steps, mark hidden (and why)...
 - UI: make state available to syntax property display, indicate is-binder, is-reference, etc
 - UI: options menu -> preferences frame?
+- UI: add billboards option: binding or scope-list or ...?
 - maybe change T != (T . T), but sync converts (T . T) -> T?
 - v is non-authoritative (wrt syntax); describe in detail what v contains, invariants, etc
 - check every #:walk; should be independent of any any rename/track parts
