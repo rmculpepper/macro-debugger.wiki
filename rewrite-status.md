@@ -25,6 +25,7 @@
 + clean up step types and descriptions
   + clean up tests: specify in tests what steps are interesting (well, better, anyway)
 + do-renames, VT, etc: sort out when Stx vs Syntax, equal vs eq
++ fixed: macro steps with armed init stx don't get redex highlighting!
 
 # To do (maybe)
 
@@ -37,8 +38,6 @@
   - remove mzscheme module tests?
   - syntax-local-*
   + add to test helpers: macros with protection
-- UI: macro steps with armed init stx don't get redex highlighting!
-  - problem: rearm-frame in vctx gets applied to term but not foci
 - UI: show list of all steps, mark hidden (and why)...
 - UI: make state available to syntax property display, indicate is-binder, is-reference, etc
 - UI: options menu -> preferences frame?
